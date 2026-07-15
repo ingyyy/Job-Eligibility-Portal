@@ -1,0 +1,41 @@
+z = False
+y = False
+x = False
+print("Welcome , please answer this questions ")
+certif = input("1. Do you have a certificate or a bootcamp ? 1.yes 2.no please answer with '1' or '2'") 
+while z == False :
+    if certif == '1' :
+        certif = True
+        z = True
+    elif certif == '2':
+        certif = False
+        z = True
+    else :
+        print("Please enter 1 or 2 ")
+        certif = input("Do you have a certificate ? 1.yes 2.no please answer with '1' or '2'") 
+
+projects = input("2. Enter the number of your projrcts or experience years: ")
+while y == False:
+    try:
+        proj = int(projects)
+        projects = int(projects)
+        y = True
+    except ValueError:
+       projects = input("2. Enter the number of your projects or experience years: ")
+       y = False
+
+pyth = input("3. Can you code with Python ? 1.yes 2.no please answer with '1' or '2'") 
+while x == False :
+    if pyth == '1' :
+        pyth = True
+        x = True
+    elif pyth == '2':
+        pyth = False
+        x = True
+    else :
+        print("Please enter 1 or 2 ")
+        pyth = input("3. Can you code with Python ? 1.yes 2.no please answer with '1' or '2'") 
+if (pyth == True and (certif == True or projects >= 2)):
+    print("Congratsss , you are accepted")
+else:
+    print("we are sorry , you are rejected ")
